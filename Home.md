@@ -14,4 +14,5 @@ This is document about project update.
 3. I'm considering chatbot in carer's application to help them understand the system. This function is optional.
 
 ## _Scalability_
+> Reason why
 1. In this project, we need fixed number of beacons. Of course, we need at least 3 beacons to track position(I think), but what if we have less beacons, or area is so large that we need more beacons?
