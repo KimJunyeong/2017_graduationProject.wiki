@@ -13,4 +13,5 @@ This is document about project update.
 2. I think it's possible to remove raspberry pi in this project. To do this, first we have to move calculating position and deciding danger situation function to patient's application. Second, we need to get the sensors to send values wireless.
 3. I'm considering chatbot in carer's application to help them understand the system. This function is optional.
 
-
+## _Scalability_
+1. In this project, we need fixed number of beacons. Of course, we need at least 3 beacons to track position(I think), but what if we have less beacons, or area is so large that we need more beacons?
