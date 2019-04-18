@@ -1,13 +1,13 @@
 Welcome to the 2017_graduationProject wiki!
 This is document about project update.
 
-## Consider improving _Indoor Positioning System_
+## Improving _Indoor Positioning System_
 > Reason why
 1. I don't know about other beacons, but it seemed that the RSSI value of the beacon we used swings a lot and broken often.
 2. We have to place beacon in a lot of places with a fixed standard but is there a better way? If not, is there any way to initialization of beacon value?
 3. Is there any way to improve O(n) when calculating position using beacons?
 
-## Considerng about _User Convenience_
+## Improving _User Convenience_
 > Reason why
 1. There is two application for two users - patients and carers, but I think it's confusing user. I want to merge them together.
 2. I think it's possible to remove raspberry pi in this project. To do this, first we have to move calculating position and deciding danger situation function to patient's application. Second, we need to get the sensors to send values wireless.
