@@ -12,6 +12,7 @@ This is document about project update.
 1. There is two application for two users - patients and carers, but I think it's confusing user. I want to merge them together.
 2. I think it's possible to remove raspberry pi in this project. To do this, first we have to move calculating position and deciding danger situation function to patient's application. Second, we need to get the sensors to send values wireless.
 3. I'm considering chatbot in carer's application to help them understand the system. This function is optional.
+4. Database Interrupt when sensor data rises.
 
 ## _Scalability_
 > Reason why
